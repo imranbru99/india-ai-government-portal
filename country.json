@@ -1,0 +1,2818 @@
+{
+  "name": "India",
+  "slug": "india",
+  "iso2": "IN",
+  "accent": "#FF9933",
+  "capital": "New Delhi",
+  "officialName": "Republic of India",
+  "tagline": "New Delhi and the states, through the third Narendra Modi ministry.",
+  "population": "About 1.44 billion",
+  "departmentsOnline": 52,
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "The third Modi ministry's union portfolios, including AYUSH, cooperation and Jal Shakti.",
+    "State or union territory, district and tehsil.",
+    "Aadhaar, PM-KISAN and the railways stay on the desks that run them."
+  ],
+  "priorityServices": [
+    "personnel",
+    "defence",
+    "home",
+    "cooperation",
+    "roads",
+    "health"
+  ],
+  "nationalFocus": "Keep Ayushman Bharat with health and Samagra Shiksha with education, and list the real union ministries.",
+  "geo": {
+    "levels": [
+      "State or union territory",
+      "District",
+      "Tehsil or taluk"
+    ],
+    "regions": [
+      {
+        "name": "Delhi",
+        "districts": [
+          {
+            "name": "New Delhi",
+            "areas": [
+              "Connaught Place",
+              "Chanakyapuri"
+            ]
+          },
+          {
+            "name": "South Delhi",
+            "areas": [
+              "Saket",
+              "Hauz Khas"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maharashtra",
+        "districts": [
+          {
+            "name": "Mumbai",
+            "areas": [
+              "Mumbai City",
+              "Andheri"
+            ]
+          },
+          {
+            "name": "Pune",
+            "areas": [
+              "Pune City",
+              "Haveli"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uttar Pradesh",
+        "districts": [
+          {
+            "name": "Lucknow",
+            "areas": [
+              "Lucknow",
+              "Mohanlalganj"
+            ]
+          },
+          {
+            "name": "Varanasi",
+            "areas": [
+              "Varanasi",
+              "Pindra"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tamil Nadu",
+        "districts": [
+          {
+            "name": "Chennai",
+            "areas": [
+              "Chennai",
+              "Ambattur"
+            ]
+          },
+          {
+            "name": "Coimbatore",
+            "areas": [
+              "Coimbatore North",
+              "Pollachi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "West Bengal",
+        "districts": [
+          {
+            "name": "Kolkata",
+            "areas": [
+              "Kolkata",
+              "Alipore"
+            ]
+          },
+          {
+            "name": "Darjeeling",
+            "areas": [
+              "Darjeeling",
+              "Siliguri"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Karnataka",
+        "districts": [
+          {
+            "name": "Bengaluru Urban",
+            "areas": [
+              "Bengaluru North",
+              "Bengaluru South"
+            ]
+          },
+          {
+            "name": "Mysuru",
+            "areas": [
+              "Mysuru",
+              "Nanjangud"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gujarat",
+        "districts": [
+          {
+            "name": "Ahmedabad",
+            "areas": [
+              "Ahmedabad City",
+              "Daskroi"
+            ]
+          },
+          {
+            "name": "Surat",
+            "areas": [
+              "Surat City",
+              "Olpad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rajasthan",
+        "districts": [
+          {
+            "name": "Jaipur",
+            "areas": [
+              "Jaipur",
+              "Sanganer"
+            ]
+          },
+          {
+            "name": "Jodhpur",
+            "areas": [
+              "Jodhpur",
+              "Phalodi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kerala",
+        "districts": [
+          {
+            "name": "Thiruvananthapuram",
+            "areas": [
+              "Thiruvananthapuram",
+              "Neyyattinkara"
+            ]
+          },
+          {
+            "name": "Ernakulam",
+            "areas": [
+              "Kanayannur",
+              "Kochi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Assam",
+        "districts": [
+          {
+            "name": "Kamrup Metropolitan",
+            "areas": [
+              "Guwahati",
+              "Dispur"
+            ]
+          },
+          {
+            "name": "Dibrugarh",
+            "areas": [
+              "Dibrugarh",
+              "Moran"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Punjab",
+        "districts": [
+          {
+            "name": "Ludhiana",
+            "areas": [
+              "Ludhiana East",
+              "Ludhiana West"
+            ]
+          },
+          {
+            "name": "Amritsar",
+            "areas": [
+              "Amritsar",
+              "Ajnala"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Telangana",
+        "districts": [
+          {
+            "name": "Hyderabad",
+            "areas": [
+              "Hyderabad",
+              "Secunderabad"
+            ]
+          },
+          {
+            "name": "Rangareddy",
+            "areas": [
+              "Rangareddy",
+              "Shamshabad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bihar",
+        "districts": [
+          {
+            "name": "Patna",
+            "areas": [
+              "Patna Sadar",
+              "Danapur"
+            ]
+          },
+          {
+            "name": "Gaya",
+            "areas": [
+              "Gaya",
+              "Bodh Gaya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jammu and Kashmir",
+        "districts": [
+          {
+            "name": "Srinagar",
+            "areas": [
+              "Srinagar",
+              "Ganderbal"
+            ]
+          },
+          {
+            "name": "Jammu",
+            "areas": [
+              "Jammu",
+              "Samba"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary republic. The president is head of state and the prime minister, leading the council of ministers responsible to the Lok Sabha, heads the government.",
+  "executive": "President Droupadi Murmu is head of state and Prime Minister Narendra Modi leads the third Modi ministry, in office since June 2024. The education portfolio moved to Pralhad Joshi on 25 July 2026. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "India services for Prime Minister Narendra Modi's third ministry: Ayushman Bharat, Samagra Shiksha, Jal Shakti and the union ministries, from New Delhi to the states and union territories.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Third_Modi_ministry",
+    "https://www.india.gov.in/"
+  ],
+  "ministries": [
+    {
+      "slug": "personnel",
+      "name": "Ministry of Personnel, Public Grievances and Pensions",
+      "description": "Ministry of Personnel, Public Grievances and Pensions is the desk residents of Republic of India use for DoPT appointment order, Pension payment order, and Centralised public grievance. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "DoPT appointment order",
+          "description": "DoPT appointment order is a live service of Ministry of Personnel, Public Grievances and Pensions. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pension payment order",
+          "description": "Pension payment order is a live service of Ministry of Personnel, Public Grievances and Pensions. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Centralised public grievance",
+          "description": "Centralised public grievance is a live service of Ministry of Personnel, Public Grievances and Pensions. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A DoPT appointment order file was sent back because the name on the form does not match the civil register used by Ministry of Personnel, Public Grievances and Pensions.",
+        "The receipt for Pension payment order is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Centralised public grievance without travelling twice."
+      ],
+      "documentTips": [
+        "For DoPT appointment order, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pension payment order, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DoPT appointment order",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Personnel, Public Grievances and Pensions. Ask whether DoPT appointment order is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for DoPT appointment order with the name and date already held for Pension payment order."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Centralised public grievance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "description": "Ministry of Defence is the desk residents of Republic of India use for Agniveer enrolment, Ex-servicemen identity card, and Defence pension. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Agniveer enrolment",
+          "description": "Agniveer enrolment is a live service of Ministry of Defence. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ex-servicemen identity card",
+          "description": "Ex-servicemen identity card is a live service of Ministry of Defence. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Defence pension",
+          "description": "Defence pension is a live service of Ministry of Defence. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Agniveer enrolment file was sent back because the name on the form does not match the civil register used by Ministry of Defence.",
+        "The receipt for Ex-servicemen identity card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Defence pension without travelling twice."
+      ],
+      "documentTips": [
+        "For Agniveer enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ex-servicemen identity card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Agniveer enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Defence. Ask whether Agniveer enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Agniveer enrolment with the name and date already held for Ex-servicemen identity card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Defence pension."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home",
+      "name": "Ministry of Home Affairs",
+      "description": "Ministry of Home Affairs is the desk residents of Republic of India use for Passport Seva file, Census schedule, and Disaster-relief sanction. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Passport Seva file",
+          "description": "Passport Seva file is a live service of Ministry of Home Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Census schedule",
+          "description": "Census schedule is a live service of Ministry of Home Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Disaster-relief sanction",
+          "description": "Disaster-relief sanction is a live service of Ministry of Home Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Passport Seva file file was sent back because the name on the form does not match the civil register used by Ministry of Home Affairs.",
+        "The receipt for Census schedule is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Disaster-relief sanction without travelling twice."
+      ],
+      "documentTips": [
+        "For Passport Seva file, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Census schedule, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport Seva file",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Home Affairs. Ask whether Passport Seva file is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Passport Seva file with the name and date already held for Census schedule."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Disaster-relief sanction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cooperation",
+      "name": "Ministry of Cooperation",
+      "description": "Ministry of Cooperation is the desk residents of Republic of India use for Multi-state cooperative registration, Primary agricultural credit society file, and Cooperative election return. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Multi-state cooperative registration",
+          "description": "Multi-state cooperative registration is a live service of Ministry of Cooperation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Primary agricultural credit society file",
+          "description": "Primary agricultural credit society file is a live service of Ministry of Cooperation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Cooperative election return",
+          "description": "Cooperative election return is a live service of Ministry of Cooperation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Multi-state cooperative registration file was sent back because the name on the form does not match the civil register used by Ministry of Cooperation.",
+        "The receipt for Primary agricultural credit society file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Cooperative election return without travelling twice."
+      ],
+      "documentTips": [
+        "For Multi-state cooperative registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Primary agricultural credit society file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Multi-state cooperative registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Cooperation. Ask whether Multi-state cooperative registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Multi-state cooperative registration with the name and date already held for Primary agricultural credit society file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Cooperative election return."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "roads",
+      "name": "Ministry of Road Transport and Highways",
+      "description": "Ministry of Road Transport and Highways is the desk residents of Republic of India use for Sarathi driving licence, Vahan registration certificate, and FASTag grievance. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Car",
+      "services": [
+        {
+          "name": "Sarathi driving licence",
+          "description": "Sarathi driving licence is a live service of Ministry of Road Transport and Highways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vahan registration certificate",
+          "description": "Vahan registration certificate is a live service of Ministry of Road Transport and Highways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "FASTag grievance",
+          "description": "FASTag grievance is a live service of Ministry of Road Transport and Highways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Sarathi driving licence file was sent back because the name on the form does not match the civil register used by Ministry of Road Transport and Highways.",
+        "The receipt for Vahan registration certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts FASTag grievance without travelling twice."
+      ],
+      "documentTips": [
+        "For Sarathi driving licence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vahan registration certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sarathi driving licence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Road Transport and Highways. Ask whether Sarathi driving licence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Sarathi driving licence with the name and date already held for Vahan registration certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about FASTag grievance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Ministry of Health and Family Welfare",
+      "description": "Ministry of Health and Family Welfare is the desk residents of Republic of India use for Ayushman Bharat PM-JAY, ABHA health account, and Universal Immunisation Programme. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Ayushman Bharat PM-JAY",
+          "description": "Ayushman Bharat PM-JAY is a live service of Ministry of Health and Family Welfare. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "ABHA health account",
+          "description": "ABHA health account is a live service of Ministry of Health and Family Welfare. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Universal Immunisation Programme",
+          "description": "Universal Immunisation Programme is a live service of Ministry of Health and Family Welfare. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ayushman Bharat PM-JAY file was sent back because the name on the form does not match the civil register used by Ministry of Health and Family Welfare.",
+        "The receipt for ABHA health account is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Universal Immunisation Programme without travelling twice."
+      ],
+      "documentTips": [
+        "For Ayushman Bharat PM-JAY, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For ABHA health account, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ayushman Bharat PM-JAY",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Health and Family Welfare. Ask whether Ayushman Bharat PM-JAY is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ayushman Bharat PM-JAY with the name and date already held for ABHA health account."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Universal Immunisation Programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chemicals",
+      "name": "Ministry of Chemicals and Fertilizers",
+      "description": "Ministry of Chemicals and Fertilizers is the desk residents of Republic of India use for Pharma Jan Samadhan, Fertiliser subsidy receipt, and Drug price notice. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Pharma Jan Samadhan",
+          "description": "Pharma Jan Samadhan is a live service of Ministry of Chemicals and Fertilizers. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fertiliser subsidy receipt",
+          "description": "Fertiliser subsidy receipt is a live service of Ministry of Chemicals and Fertilizers. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Drug price notice",
+          "description": "Drug price notice is a live service of Ministry of Chemicals and Fertilizers. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pharma Jan Samadhan file was sent back because the name on the form does not match the civil register used by Ministry of Chemicals and Fertilizers.",
+        "The receipt for Fertiliser subsidy receipt is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Drug price notice without travelling twice."
+      ],
+      "documentTips": [
+        "For Pharma Jan Samadhan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fertiliser subsidy receipt, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pharma Jan Samadhan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Chemicals and Fertilizers. Ask whether Pharma Jan Samadhan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pharma Jan Samadhan with the name and date already held for Fertiliser subsidy receipt."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Drug price notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Farmers' Welfare",
+      "description": "Ministry of Agriculture and Farmers' Welfare is the desk residents of Republic of India use for PM-KISAN instalment, Soil Health Card, and Kisan Credit Card. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "PM-KISAN instalment",
+          "description": "PM-KISAN instalment is a live service of Ministry of Agriculture and Farmers' Welfare. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Soil Health Card",
+          "description": "Soil Health Card is a live service of Ministry of Agriculture and Farmers' Welfare. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kisan Credit Card",
+          "description": "Kisan Credit Card is a live service of Ministry of Agriculture and Farmers' Welfare. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A PM-KISAN instalment file was sent back because the name on the form does not match the civil register used by Ministry of Agriculture and Farmers' Welfare.",
+        "The receipt for Soil Health Card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kisan Credit Card without travelling twice."
+      ],
+      "documentTips": [
+        "For PM-KISAN instalment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Soil Health Card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PM-KISAN instalment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Agriculture and Farmers' Welfare. Ask whether PM-KISAN instalment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for PM-KISAN instalment with the name and date already held for Soil Health Card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kisan Credit Card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rural",
+      "name": "Ministry of Rural Development",
+      "description": "Ministry of Rural Development is the desk residents of Republic of India use for MGNREGA job card, PM Awas Gramin, and NSAP pension. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "MGNREGA job card",
+          "description": "MGNREGA job card is a live service of Ministry of Rural Development. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PM Awas Gramin",
+          "description": "PM Awas Gramin is a live service of Ministry of Rural Development. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "NSAP pension",
+          "description": "NSAP pension is a live service of Ministry of Rural Development. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A MGNREGA job card file was sent back because the name on the form does not match the civil register used by Ministry of Rural Development.",
+        "The receipt for PM Awas Gramin is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts NSAP pension without travelling twice."
+      ],
+      "documentTips": [
+        "For MGNREGA job card, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For PM Awas Gramin, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File MGNREGA job card",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Rural Development. Ask whether MGNREGA job card is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for MGNREGA job card with the name and date already held for PM Awas Gramin."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about NSAP pension."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "description": "Ministry of Finance is the desk residents of Republic of India use for Income-tax e-filing, GST return, and PAN application. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Income-tax e-filing",
+          "description": "Income-tax e-filing is a live service of Ministry of Finance. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "GST return",
+          "description": "GST return is a live service of Ministry of Finance. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PAN application",
+          "description": "PAN application is a live service of Ministry of Finance. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Income-tax e-filing file was sent back because the name on the form does not match the civil register used by Ministry of Finance.",
+        "The receipt for GST return is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts PAN application without travelling twice."
+      ],
+      "documentTips": [
+        "For Income-tax e-filing, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For GST return, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Income-tax e-filing",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Finance. Ask whether Income-tax e-filing is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Income-tax e-filing with the name and date already held for GST return."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about PAN application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corporate",
+      "name": "Ministry of Corporate Affairs",
+      "description": "Ministry of Corporate Affairs is the desk residents of Republic of India use for SPICe+ company incorporation, DIN allotment, and MCA annual return. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "SPICe+ company incorporation",
+          "description": "SPICe+ company incorporation is a live service of Ministry of Corporate Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "DIN allotment",
+          "description": "DIN allotment is a live service of Ministry of Corporate Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "MCA annual return",
+          "description": "MCA annual return is a live service of Ministry of Corporate Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A SPICe+ company incorporation file was sent back because the name on the form does not match the civil register used by Ministry of Corporate Affairs.",
+        "The receipt for DIN allotment is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts MCA annual return without travelling twice."
+      ],
+      "documentTips": [
+        "For SPICe+ company incorporation, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For DIN allotment, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SPICe+ company incorporation",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Corporate Affairs. Ask whether SPICe+ company incorporation is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for SPICe+ company incorporation with the name and date already held for DIN allotment."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about MCA annual return."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "external",
+      "name": "Ministry of External Affairs",
+      "description": "Ministry of External Affairs is the desk residents of Republic of India use for Passport, OCI card, and Apostille. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Passport",
+          "description": "Passport is a live service of Ministry of External Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "OCI card",
+          "description": "OCI card is a live service of Ministry of External Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Ministry of External Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Passport file was sent back because the name on the form does not match the civil register used by Ministry of External Affairs.",
+        "The receipt for OCI card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Apostille without travelling twice."
+      ],
+      "documentTips": [
+        "For Passport, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For OCI card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of External Affairs. Ask whether Passport is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Passport with the name and date already held for OCI card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Apostille."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "power",
+      "name": "Ministry of Power",
+      "description": "Ministry of Power is the desk residents of Republic of India use for Saubhagya connection, Electricity bill grievance, and Renewable purchase obligation. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Saubhagya connection",
+          "description": "Saubhagya connection is a live service of Ministry of Power. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Electricity bill grievance",
+          "description": "Electricity bill grievance is a live service of Ministry of Power. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Renewable purchase obligation",
+          "description": "Renewable purchase obligation is a live service of Ministry of Power. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Saubhagya connection file was sent back because the name on the form does not match the civil register used by Ministry of Power.",
+        "The receipt for Electricity bill grievance is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Renewable purchase obligation without travelling twice."
+      ],
+      "documentTips": [
+        "For Saubhagya connection, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Electricity bill grievance, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Saubhagya connection",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Power. Ask whether Saubhagya connection is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Saubhagya connection with the name and date already held for Electricity bill grievance."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Renewable purchase obligation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "housing",
+      "name": "Ministry of Housing and Urban Affairs",
+      "description": "Ministry of Housing and Urban Affairs is the desk residents of Republic of India use for PMAY Urban, Smart Cities project, and Building plan approval. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "PMAY Urban",
+          "description": "PMAY Urban is a live service of Ministry of Housing and Urban Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Smart Cities project",
+          "description": "Smart Cities project is a live service of Ministry of Housing and Urban Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Building plan approval",
+          "description": "Building plan approval is a live service of Ministry of Housing and Urban Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A PMAY Urban file was sent back because the name on the form does not match the civil register used by Ministry of Housing and Urban Affairs.",
+        "The receipt for Smart Cities project is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Building plan approval without travelling twice."
+      ],
+      "documentTips": [
+        "For PMAY Urban, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Smart Cities project, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PMAY Urban",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Housing and Urban Affairs. Ask whether PMAY Urban is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for PMAY Urban with the name and date already held for Smart Cities project."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Building plan approval."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "heavy",
+      "name": "Ministry of Heavy Industries",
+      "description": "Ministry of Heavy Industries is the desk residents of Republic of India use for PLI auto incentive, FAME vehicle claim, and Capital goods tender. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "PLI auto incentive",
+          "description": "PLI auto incentive is a live service of Ministry of Heavy Industries. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "FAME vehicle claim",
+          "description": "FAME vehicle claim is a live service of Ministry of Heavy Industries. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Capital goods tender",
+          "description": "Capital goods tender is a live service of Ministry of Heavy Industries. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A PLI auto incentive file was sent back because the name on the form does not match the civil register used by Ministry of Heavy Industries.",
+        "The receipt for FAME vehicle claim is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Capital goods tender without travelling twice."
+      ],
+      "documentTips": [
+        "For PLI auto incentive, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For FAME vehicle claim, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PLI auto incentive",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Heavy Industries. Ask whether PLI auto incentive is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for PLI auto incentive with the name and date already held for FAME vehicle claim."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Capital goods tender."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "steel",
+      "name": "Ministry of Steel",
+      "description": "Ministry of Steel is the desk residents of Republic of India use for Steel quality certificate, SAIL dealer registration, and Iron-ore linkage. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Steel quality certificate",
+          "description": "Steel quality certificate is a live service of Ministry of Steel. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "SAIL dealer registration",
+          "description": "SAIL dealer registration is a live service of Ministry of Steel. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Iron-ore linkage",
+          "description": "Iron-ore linkage is a live service of Ministry of Steel. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Steel quality certificate file was sent back because the name on the form does not match the civil register used by Ministry of Steel.",
+        "The receipt for SAIL dealer registration is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Iron-ore linkage without travelling twice."
+      ],
+      "documentTips": [
+        "For Steel quality certificate, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For SAIL dealer registration, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Steel quality certificate",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Steel. Ask whether Steel quality certificate is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Steel quality certificate with the name and date already held for SAIL dealer registration."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Iron-ore linkage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "commerce",
+      "name": "Ministry of Commerce and Industry",
+      "description": "Ministry of Commerce and Industry is the desk residents of Republic of India use for IEC code, Startup India recognition, and GeM seller registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "IEC code",
+          "description": "IEC code is a live service of Ministry of Commerce and Industry. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Startup India recognition",
+          "description": "Startup India recognition is a live service of Ministry of Commerce and Industry. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "GeM seller registration",
+          "description": "GeM seller registration is a live service of Ministry of Commerce and Industry. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A IEC code file was sent back because the name on the form does not match the civil register used by Ministry of Commerce and Industry.",
+        "The receipt for Startup India recognition is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts GeM seller registration without travelling twice."
+      ],
+      "documentTips": [
+        "For IEC code, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Startup India recognition, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File IEC code",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Commerce and Industry. Ask whether IEC code is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for IEC code with the name and date already held for Startup India recognition."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about GeM seller registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "description": "Ministry of Education is the desk residents of Republic of India use for Samagra Shiksha, PM POSHAN, and UDISE+ school record. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Samagra Shiksha",
+          "description": "Samagra Shiksha is a live service of Ministry of Education. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PM POSHAN",
+          "description": "PM POSHAN is a live service of Ministry of Education. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "UDISE+ school record",
+          "description": "UDISE+ school record is a live service of Ministry of Education. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Samagra Shiksha file was sent back because the name on the form does not match the civil register used by Ministry of Education.",
+        "The receipt for PM POSHAN is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts UDISE+ school record without travelling twice."
+      ],
+      "documentTips": [
+        "For Samagra Shiksha, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For PM POSHAN, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Samagra Shiksha",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Education. Ask whether Samagra Shiksha is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Samagra Shiksha with the name and date already held for PM POSHAN."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about UDISE+ school record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "msme",
+      "name": "Ministry of Micro, Small and Medium Enterprises",
+      "description": "Ministry of Micro, Small and Medium Enterprises is the desk residents of Republic of India use for Udyam registration, PMEGP application, and CGTMSE guarantee. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Udyam registration",
+          "description": "Udyam registration is a live service of Ministry of Micro, Small and Medium Enterprises. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PMEGP application",
+          "description": "PMEGP application is a live service of Ministry of Micro, Small and Medium Enterprises. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "CGTMSE guarantee",
+          "description": "CGTMSE guarantee is a live service of Ministry of Micro, Small and Medium Enterprises. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Udyam registration file was sent back because the name on the form does not match the civil register used by Ministry of Micro, Small and Medium Enterprises.",
+        "The receipt for PMEGP application is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts CGTMSE guarantee without travelling twice."
+      ],
+      "documentTips": [
+        "For Udyam registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For PMEGP application, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Udyam registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Micro, Small and Medium Enterprises. Ask whether Udyam registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Udyam registration with the name and date already held for PMEGP application."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about CGTMSE guarantee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "panchayat",
+      "name": "Ministry of Panchayati Raj",
+      "description": "Ministry of Panchayati Raj is the desk residents of Republic of India use for Gram panchayat development plan, eGramSwaraj entry, and Panchayat election roll. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Gram panchayat development plan",
+          "description": "Gram panchayat development plan is a live service of Ministry of Panchayati Raj. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "eGramSwaraj entry",
+          "description": "eGramSwaraj entry is a live service of Ministry of Panchayati Raj. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Panchayat election roll",
+          "description": "Panchayat election roll is a live service of Ministry of Panchayati Raj. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Gram panchayat development plan file was sent back because the name on the form does not match the civil register used by Ministry of Panchayati Raj.",
+        "The receipt for eGramSwaraj entry is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Panchayat election roll without travelling twice."
+      ],
+      "documentTips": [
+        "For Gram panchayat development plan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For eGramSwaraj entry, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Gram panchayat development plan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Panchayati Raj. Ask whether Gram panchayat development plan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Gram panchayat development plan with the name and date already held for eGramSwaraj entry."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Panchayat election roll."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries, Animal Husbandry and Dairying",
+      "description": "Ministry of Fisheries, Animal Husbandry and Dairying is the desk residents of Republic of India use for PMMSY fishing application, Livestock vaccination, and KCC for animal husbandry. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Fish",
+      "services": [
+        {
+          "name": "PMMSY fishing application",
+          "description": "PMMSY fishing application is a live service of Ministry of Fisheries, Animal Husbandry and Dairying. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Livestock vaccination",
+          "description": "Livestock vaccination is a live service of Ministry of Fisheries, Animal Husbandry and Dairying. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "KCC for animal husbandry",
+          "description": "KCC for animal husbandry is a live service of Ministry of Fisheries, Animal Husbandry and Dairying. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A PMMSY fishing application file was sent back because the name on the form does not match the civil register used by Ministry of Fisheries, Animal Husbandry and Dairying.",
+        "The receipt for Livestock vaccination is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts KCC for animal husbandry without travelling twice."
+      ],
+      "documentTips": [
+        "For PMMSY fishing application, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Livestock vaccination, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PMMSY fishing application",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Fisheries, Animal Husbandry and Dairying. Ask whether PMMSY fishing application is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for PMMSY fishing application with the name and date already held for Livestock vaccination."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about KCC for animal husbandry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ports",
+      "name": "Ministry of Ports, Shipping and Waterways",
+      "description": "Ministry of Ports, Shipping and Waterways is the desk residents of Republic of India use for Sagarmala project file, Seafarer identity, and Port trust licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Anchor",
+      "services": [
+        {
+          "name": "Sagarmala project file",
+          "description": "Sagarmala project file is a live service of Ministry of Ports, Shipping and Waterways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Seafarer identity",
+          "description": "Seafarer identity is a live service of Ministry of Ports, Shipping and Waterways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Port trust licence",
+          "description": "Port trust licence is a live service of Ministry of Ports, Shipping and Waterways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Sagarmala project file file was sent back because the name on the form does not match the civil register used by Ministry of Ports, Shipping and Waterways.",
+        "The receipt for Seafarer identity is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Port trust licence without travelling twice."
+      ],
+      "documentTips": [
+        "For Sagarmala project file, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Seafarer identity, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sagarmala project file",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Ports, Shipping and Waterways. Ask whether Sagarmala project file is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Sagarmala project file with the name and date already held for Seafarer identity."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Port trust licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-justice",
+      "name": "Ministry of Social Justice and Empowerment",
+      "description": "Ministry of Social Justice and Empowerment is the desk residents of Republic of India use for Scholarship for scheduled castes, Disability certificate, and Senior citizen helpline. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Scholarship for scheduled castes",
+          "description": "Scholarship for scheduled castes is a live service of Ministry of Social Justice and Empowerment. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Disability certificate",
+          "description": "Disability certificate is a live service of Ministry of Social Justice and Empowerment. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Senior citizen helpline",
+          "description": "Senior citizen helpline is a live service of Ministry of Social Justice and Empowerment. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Scholarship for scheduled castes file was sent back because the name on the form does not match the civil register used by Ministry of Social Justice and Empowerment.",
+        "The receipt for Disability certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Senior citizen helpline without travelling twice."
+      ],
+      "documentTips": [
+        "For Scholarship for scheduled castes, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Disability certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Scholarship for scheduled castes",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Social Justice and Empowerment. Ask whether Scholarship for scheduled castes is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Scholarship for scheduled castes with the name and date already held for Disability certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Senior citizen helpline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aviation",
+      "name": "Ministry of Civil Aviation",
+      "description": "Ministry of Civil Aviation is the desk residents of Republic of India use for Digi Yatra enrolment, Drone registration, and Airport pass. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Digi Yatra enrolment",
+          "description": "Digi Yatra enrolment is a live service of Ministry of Civil Aviation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Drone registration",
+          "description": "Drone registration is a live service of Ministry of Civil Aviation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Airport pass",
+          "description": "Airport pass is a live service of Ministry of Civil Aviation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Digi Yatra enrolment file was sent back because the name on the form does not match the civil register used by Ministry of Civil Aviation.",
+        "The receipt for Drone registration is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Airport pass without travelling twice."
+      ],
+      "documentTips": [
+        "For Digi Yatra enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Drone registration, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Digi Yatra enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Civil Aviation. Ask whether Digi Yatra enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Digi Yatra enrolment with the name and date already held for Drone registration."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Airport pass."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "consumer",
+      "name": "Ministry of Consumer Affairs, Food and Public Distribution",
+      "description": "Ministry of Consumer Affairs, Food and Public Distribution is the desk residents of Republic of India use for Ration card, National Consumer Helpline, and Legal metrology verification. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Receipt",
+      "services": [
+        {
+          "name": "Ration card",
+          "description": "Ration card is a live service of Ministry of Consumer Affairs, Food and Public Distribution. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "National Consumer Helpline",
+          "description": "National Consumer Helpline is a live service of Ministry of Consumer Affairs, Food and Public Distribution. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legal metrology verification",
+          "description": "Legal metrology verification is a live service of Ministry of Consumer Affairs, Food and Public Distribution. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ration card file was sent back because the name on the form does not match the civil register used by Ministry of Consumer Affairs, Food and Public Distribution.",
+        "The receipt for National Consumer Helpline is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Legal metrology verification without travelling twice."
+      ],
+      "documentTips": [
+        "For Ration card, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For National Consumer Helpline, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ration card",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Consumer Affairs, Food and Public Distribution. Ask whether Ration card is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ration card with the name and date already held for National Consumer Helpline."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Legal metrology verification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "renewable",
+      "name": "Ministry of New and Renewable Energy",
+      "description": "Ministry of New and Renewable Energy is the desk residents of Republic of India use for PM Surya Ghar, Rooftop solar subsidy, and Renewable energy certificate. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "PM Surya Ghar",
+          "description": "PM Surya Ghar is a live service of Ministry of New and Renewable Energy. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Rooftop solar subsidy",
+          "description": "Rooftop solar subsidy is a live service of Ministry of New and Renewable Energy. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Renewable energy certificate",
+          "description": "Renewable energy certificate is a live service of Ministry of New and Renewable Energy. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A PM Surya Ghar file was sent back because the name on the form does not match the civil register used by Ministry of New and Renewable Energy.",
+        "The receipt for Rooftop solar subsidy is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Renewable energy certificate without travelling twice."
+      ],
+      "documentTips": [
+        "For PM Surya Ghar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Rooftop solar subsidy, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PM Surya Ghar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of New and Renewable Energy. Ask whether PM Surya Ghar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for PM Surya Ghar with the name and date already held for Rooftop solar subsidy."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Renewable energy certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tribal",
+      "name": "Ministry of Tribal Affairs",
+      "description": "Ministry of Tribal Affairs is the desk residents of Republic of India use for Scheduled tribe certificate, Eklavya school admission, and Forest rights claim. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Scheduled tribe certificate",
+          "description": "Scheduled tribe certificate is a live service of Ministry of Tribal Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Eklavya school admission",
+          "description": "Eklavya school admission is a live service of Ministry of Tribal Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Forest rights claim",
+          "description": "Forest rights claim is a live service of Ministry of Tribal Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Scheduled tribe certificate file was sent back because the name on the form does not match the civil register used by Ministry of Tribal Affairs.",
+        "The receipt for Eklavya school admission is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Forest rights claim without travelling twice."
+      ],
+      "documentTips": [
+        "For Scheduled tribe certificate, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Eklavya school admission, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Scheduled tribe certificate",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Tribal Affairs. Ask whether Scheduled tribe certificate is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Scheduled tribe certificate with the name and date already held for Eklavya school admission."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Forest rights claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "textiles",
+      "name": "Ministry of Textiles",
+      "description": "Ministry of Textiles is the desk residents of Republic of India use for Handloom mark, PM MITRA park plot, and Silk board registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Handloom mark",
+          "description": "Handloom mark is a live service of Ministry of Textiles. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PM MITRA park plot",
+          "description": "PM MITRA park plot is a live service of Ministry of Textiles. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Silk board registration",
+          "description": "Silk board registration is a live service of Ministry of Textiles. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Handloom mark file was sent back because the name on the form does not match the civil register used by Ministry of Textiles.",
+        "The receipt for PM MITRA park plot is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Silk board registration without travelling twice."
+      ],
+      "documentTips": [
+        "For Handloom mark, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For PM MITRA park plot, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Handloom mark",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Textiles. Ask whether Handloom mark is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Handloom mark with the name and date already held for PM MITRA park plot."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Silk board registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "railways",
+      "name": "Ministry of Railways",
+      "description": "Ministry of Railways is the desk residents of Republic of India use for IRCTC reservation, UTS unreserved ticket, and Railway recruitment application. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "IRCTC reservation",
+          "description": "IRCTC reservation is a live service of Ministry of Railways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "UTS unreserved ticket",
+          "description": "UTS unreserved ticket is a live service of Ministry of Railways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Railway recruitment application",
+          "description": "Railway recruitment application is a live service of Ministry of Railways. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A IRCTC reservation file was sent back because the name on the form does not match the civil register used by Ministry of Railways.",
+        "The receipt for UTS unreserved ticket is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Railway recruitment application without travelling twice."
+      ],
+      "documentTips": [
+        "For IRCTC reservation, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For UTS unreserved ticket, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File IRCTC reservation",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Railways. Ask whether IRCTC reservation is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for IRCTC reservation with the name and date already held for UTS unreserved ticket."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Railway recruitment application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "broadcasting",
+      "name": "Ministry of Information and Broadcasting",
+      "description": "Ministry of Information and Broadcasting is the desk residents of Republic of India use for Press accreditation, Community radio licence, and Film certification. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "Press accreditation",
+          "description": "Press accreditation is a live service of Ministry of Information and Broadcasting. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Community radio licence",
+          "description": "Community radio licence is a live service of Ministry of Information and Broadcasting. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Film certification",
+          "description": "Film certification is a live service of Ministry of Information and Broadcasting. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Press accreditation file was sent back because the name on the form does not match the civil register used by Ministry of Information and Broadcasting.",
+        "The receipt for Community radio licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Film certification without travelling twice."
+      ],
+      "documentTips": [
+        "For Press accreditation, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Community radio licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Press accreditation",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Information and Broadcasting. Ask whether Press accreditation is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Press accreditation with the name and date already held for Community radio licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Film certification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "meity",
+      "name": "Ministry of Electronics and Information Technology",
+      "description": "Ministry of Electronics and Information Technology is the desk residents of Republic of India use for DigiLocker, Aadhaar update, and India Stack consent. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "DigiLocker",
+          "description": "DigiLocker is a live service of Ministry of Electronics and Information Technology. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aadhaar update",
+          "description": "Aadhaar update is a live service of Ministry of Electronics and Information Technology. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "India Stack consent",
+          "description": "India Stack consent is a live service of Ministry of Electronics and Information Technology. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A DigiLocker file was sent back because the name on the form does not match the civil register used by Ministry of Electronics and Information Technology.",
+        "The receipt for Aadhaar update is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts India Stack consent without travelling twice."
+      ],
+      "documentTips": [
+        "For DigiLocker, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Aadhaar update, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DigiLocker",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Electronics and Information Technology. Ask whether DigiLocker is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for DigiLocker with the name and date already held for Aadhaar update."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about India Stack consent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "communications",
+      "name": "Ministry of Communications",
+      "description": "Ministry of Communications is the desk residents of Republic of India use for India Post tracking, Sanchar Saathi SIM check, and Telecom licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "India Post tracking",
+          "description": "India Post tracking is a live service of Ministry of Communications. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sanchar Saathi SIM check",
+          "description": "Sanchar Saathi SIM check is a live service of Ministry of Communications. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Telecom licence",
+          "description": "Telecom licence is a live service of Ministry of Communications. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A India Post tracking file was sent back because the name on the form does not match the civil register used by Ministry of Communications.",
+        "The receipt for Sanchar Saathi SIM check is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Telecom licence without travelling twice."
+      ],
+      "documentTips": [
+        "For India Post tracking, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Sanchar Saathi SIM check, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File India Post tracking",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Communications. Ask whether India Post tracking is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for India Post tracking with the name and date already held for Sanchar Saathi SIM check."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Telecom licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "doner",
+      "name": "Ministry of Development of North Eastern Region",
+      "description": "Ministry of Development of North Eastern Region is the desk residents of Republic of India use for NESIDS project, North-east livelihood file, and NLCPR sanction. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Mountain",
+      "services": [
+        {
+          "name": "NESIDS project",
+          "description": "NESIDS project is a live service of Ministry of Development of North Eastern Region. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "North-east livelihood file",
+          "description": "North-east livelihood file is a live service of Ministry of Development of North Eastern Region. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "NLCPR sanction",
+          "description": "NLCPR sanction is a live service of Ministry of Development of North Eastern Region. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A NESIDS project file was sent back because the name on the form does not match the civil register used by Ministry of Development of North Eastern Region.",
+        "The receipt for North-east livelihood file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts NLCPR sanction without travelling twice."
+      ],
+      "documentTips": [
+        "For NESIDS project, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For North-east livelihood file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NESIDS project",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Development of North Eastern Region. Ask whether NESIDS project is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for NESIDS project with the name and date already held for North-east livelihood file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about NLCPR sanction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment, Forest and Climate Change",
+      "description": "Ministry of Environment, Forest and Climate Change is the desk residents of Republic of India use for Environmental clearance, Forest clearance, and PARIVESH application. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Environmental clearance",
+          "description": "Environmental clearance is a live service of Ministry of Environment, Forest and Climate Change. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Forest clearance",
+          "description": "Forest clearance is a live service of Ministry of Environment, Forest and Climate Change. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PARIVESH application",
+          "description": "PARIVESH application is a live service of Ministry of Environment, Forest and Climate Change. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Environmental clearance file was sent back because the name on the form does not match the civil register used by Ministry of Environment, Forest and Climate Change.",
+        "The receipt for Forest clearance is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts PARIVESH application without travelling twice."
+      ],
+      "documentTips": [
+        "For Environmental clearance, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Forest clearance, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental clearance",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Environment, Forest and Climate Change. Ask whether Environmental clearance is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Environmental clearance with the name and date already held for Forest clearance."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about PARIVESH application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Culture",
+      "description": "Ministry of Culture is the desk residents of Republic of India use for ASI monument permission, Cultural function grant, and Museum fellowship. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "ASI monument permission",
+          "description": "ASI monument permission is a live service of Ministry of Culture. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Cultural function grant",
+          "description": "Cultural function grant is a live service of Ministry of Culture. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Museum fellowship",
+          "description": "Museum fellowship is a live service of Ministry of Culture. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A ASI monument permission file was sent back because the name on the form does not match the civil register used by Ministry of Culture.",
+        "The receipt for Cultural function grant is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Museum fellowship without travelling twice."
+      ],
+      "documentTips": [
+        "For ASI monument permission, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Cultural function grant, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ASI monument permission",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Culture. Ask whether ASI monument permission is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for ASI monument permission with the name and date already held for Cultural function grant."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Museum fellowship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "Ministry of Tourism",
+      "description": "Ministry of Tourism is the desk residents of Republic of India use for Incredible India registration, Tourist guide licence, and Dekho Apna Desh event. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Incredible India registration",
+          "description": "Incredible India registration is a live service of Ministry of Tourism. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tourist guide licence",
+          "description": "Tourist guide licence is a live service of Ministry of Tourism. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Dekho Apna Desh event",
+          "description": "Dekho Apna Desh event is a live service of Ministry of Tourism. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Incredible India registration file was sent back because the name on the form does not match the civil register used by Ministry of Tourism.",
+        "The receipt for Tourist guide licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Dekho Apna Desh event without travelling twice."
+      ],
+      "documentTips": [
+        "For Incredible India registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tourist guide licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Incredible India registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Tourism. Ask whether Incredible India registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Incredible India registration with the name and date already held for Tourist guide licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Dekho Apna Desh event."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "women",
+      "name": "Ministry of Women and Child Development",
+      "description": "Ministry of Women and Child Development is the desk residents of Republic of India use for POSHAN tracker, Beti Bachao file, and Childline referral. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "POSHAN tracker",
+          "description": "POSHAN tracker is a live service of Ministry of Women and Child Development. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Beti Bachao file",
+          "description": "Beti Bachao file is a live service of Ministry of Women and Child Development. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Childline referral",
+          "description": "Childline referral is a live service of Ministry of Women and Child Development. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A POSHAN tracker file was sent back because the name on the form does not match the civil register used by Ministry of Women and Child Development.",
+        "The receipt for Beti Bachao file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Childline referral without travelling twice."
+      ],
+      "documentTips": [
+        "For POSHAN tracker, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Beti Bachao file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File POSHAN tracker",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Women and Child Development. Ask whether POSHAN tracker is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for POSHAN tracker with the name and date already held for Beti Bachao file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Childline referral."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "parliamentary",
+      "name": "Ministry of Parliamentary Affairs",
+      "description": "Ministry of Parliamentary Affairs is the desk residents of Republic of India use for Parliamentary question, Consultative committee note, and Session bulletin. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Parliamentary question",
+          "description": "Parliamentary question is a live service of Ministry of Parliamentary Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Consultative committee note",
+          "description": "Consultative committee note is a live service of Ministry of Parliamentary Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Session bulletin",
+          "description": "Session bulletin is a live service of Ministry of Parliamentary Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Parliamentary question file was sent back because the name on the form does not match the civil register used by Ministry of Parliamentary Affairs.",
+        "The receipt for Consultative committee note is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Session bulletin without travelling twice."
+      ],
+      "documentTips": [
+        "For Parliamentary question, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Consultative committee note, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Parliamentary question",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Parliamentary Affairs. Ask whether Parliamentary question is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Parliamentary question with the name and date already held for Consultative committee note."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Session bulletin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minority",
+      "name": "Ministry of Minority Affairs",
+      "description": "Ministry of Minority Affairs is the desk residents of Republic of India use for Scholarship for minorities, Waqf registration, and Haj assistance. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Scholarship for minorities",
+          "description": "Scholarship for minorities is a live service of Ministry of Minority Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Waqf registration",
+          "description": "Waqf registration is a live service of Ministry of Minority Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Haj assistance",
+          "description": "Haj assistance is a live service of Ministry of Minority Affairs. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Scholarship for minorities file was sent back because the name on the form does not match the civil register used by Ministry of Minority Affairs.",
+        "The receipt for Waqf registration is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Haj assistance without travelling twice."
+      ],
+      "documentTips": [
+        "For Scholarship for minorities, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Waqf registration, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Scholarship for minorities",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Minority Affairs. Ask whether Scholarship for minorities is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Scholarship for minorities with the name and date already held for Waqf registration."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Haj assistance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "petroleum",
+      "name": "Ministry of Petroleum and Natural Gas",
+      "description": "Ministry of Petroleum and Natural Gas is the desk residents of Republic of India use for Ujjwala LPG connection, Petrol-pump licence, and City gas grievance. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Ujjwala LPG connection",
+          "description": "Ujjwala LPG connection is a live service of Ministry of Petroleum and Natural Gas. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Petrol-pump licence",
+          "description": "Petrol-pump licence is a live service of Ministry of Petroleum and Natural Gas. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "City gas grievance",
+          "description": "City gas grievance is a live service of Ministry of Petroleum and Natural Gas. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ujjwala LPG connection file was sent back because the name on the form does not match the civil register used by Ministry of Petroleum and Natural Gas.",
+        "The receipt for Petrol-pump licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts City gas grievance without travelling twice."
+      ],
+      "documentTips": [
+        "For Ujjwala LPG connection, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Petrol-pump licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ujjwala LPG connection",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Petroleum and Natural Gas. Ask whether Ujjwala LPG connection is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ujjwala LPG connection with the name and date already held for Petrol-pump licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about City gas grievance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour and Employment",
+      "description": "Ministry of Labour and Employment is the desk residents of Republic of India use for EPFO passbook, e-Shram card, and ESIC registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "EPFO passbook",
+          "description": "EPFO passbook is a live service of Ministry of Labour and Employment. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "e-Shram card",
+          "description": "e-Shram card is a live service of Ministry of Labour and Employment. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "ESIC registration",
+          "description": "ESIC registration is a live service of Ministry of Labour and Employment. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A EPFO passbook file was sent back because the name on the form does not match the civil register used by Ministry of Labour and Employment.",
+        "The receipt for e-Shram card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts ESIC registration without travelling twice."
+      ],
+      "documentTips": [
+        "For EPFO passbook, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For e-Shram card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File EPFO passbook",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Labour and Employment. Ask whether EPFO passbook is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for EPFO passbook with the name and date already held for e-Shram card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about ESIC registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "youth",
+      "name": "Ministry of Youth Affairs and Sports",
+      "description": "Ministry of Youth Affairs and Sports is the desk residents of Republic of India use for Khelo India enrolment, NYKS volunteer card, and Sports authority stipend. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Khelo India enrolment",
+          "description": "Khelo India enrolment is a live service of Ministry of Youth Affairs and Sports. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "NYKS volunteer card",
+          "description": "NYKS volunteer card is a live service of Ministry of Youth Affairs and Sports. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sports authority stipend",
+          "description": "Sports authority stipend is a live service of Ministry of Youth Affairs and Sports. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Khelo India enrolment file was sent back because the name on the form does not match the civil register used by Ministry of Youth Affairs and Sports.",
+        "The receipt for NYKS volunteer card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sports authority stipend without travelling twice."
+      ],
+      "documentTips": [
+        "For Khelo India enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For NYKS volunteer card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Khelo India enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Youth Affairs and Sports. Ask whether Khelo India enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Khelo India enrolment with the name and date already held for NYKS volunteer card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sports authority stipend."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "coal",
+      "name": "Ministry of Coal",
+      "description": "Ministry of Coal is the desk residents of Republic of India use for Coal linkage, Mine opening permission, and Coal block allotment. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Mountain",
+      "services": [
+        {
+          "name": "Coal linkage",
+          "description": "Coal linkage is a live service of Ministry of Coal. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Mine opening permission",
+          "description": "Mine opening permission is a live service of Ministry of Coal. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Coal block allotment",
+          "description": "Coal block allotment is a live service of Ministry of Coal. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Coal linkage file was sent back because the name on the form does not match the civil register used by Ministry of Coal.",
+        "The receipt for Mine opening permission is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Coal block allotment without travelling twice."
+      ],
+      "documentTips": [
+        "For Coal linkage, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Mine opening permission, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Coal linkage",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Coal. Ask whether Coal linkage is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Coal linkage with the name and date already held for Mine opening permission."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Coal block allotment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mines",
+      "name": "Ministry of Mines",
+      "description": "Ministry of Mines is the desk residents of Republic of India use for Mining lease, IBM returns, and Minor mineral permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Mountain",
+      "services": [
+        {
+          "name": "Mining lease",
+          "description": "Mining lease is a live service of Ministry of Mines. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "IBM returns",
+          "description": "IBM returns is a live service of Ministry of Mines. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Minor mineral permit",
+          "description": "Minor mineral permit is a live service of Ministry of Mines. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Mining lease file was sent back because the name on the form does not match the civil register used by Ministry of Mines.",
+        "The receipt for IBM returns is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Minor mineral permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Mining lease, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For IBM returns, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mining lease",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Mines. Ask whether Mining lease is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Mining lease with the name and date already held for IBM returns."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Minor mineral permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "food-processing",
+      "name": "Ministry of Food Processing Industries",
+      "description": "Ministry of Food Processing Industries is the desk residents of Republic of India use for PMKSY cold-chain grant, FSSAI referral, and Mega food park plot. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "PMKSY cold-chain grant",
+          "description": "PMKSY cold-chain grant is a live service of Ministry of Food Processing Industries. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "FSSAI referral",
+          "description": "FSSAI referral is a live service of Ministry of Food Processing Industries. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Mega food park plot",
+          "description": "Mega food park plot is a live service of Ministry of Food Processing Industries. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A PMKSY cold-chain grant file was sent back because the name on the form does not match the civil register used by Ministry of Food Processing Industries.",
+        "The receipt for FSSAI referral is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Mega food park plot without travelling twice."
+      ],
+      "documentTips": [
+        "For PMKSY cold-chain grant, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For FSSAI referral, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PMKSY cold-chain grant",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Food Processing Industries. Ask whether PMKSY cold-chain grant is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for PMKSY cold-chain grant with the name and date already held for FSSAI referral."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Mega food park plot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "jal-shakti",
+      "name": "Ministry of Jal Shakti",
+      "description": "Ministry of Jal Shakti is the desk residents of Republic of India use for Jal Jeevan tap connection, Namami Gange project, and Groundwater permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Leaf",
+      "services": [
+        {
+          "name": "Jal Jeevan tap connection",
+          "description": "Jal Jeevan tap connection is a live service of Ministry of Jal Shakti. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Namami Gange project",
+          "description": "Namami Gange project is a live service of Ministry of Jal Shakti. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Groundwater permit",
+          "description": "Groundwater permit is a live service of Ministry of Jal Shakti. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Jal Jeevan tap connection file was sent back because the name on the form does not match the civil register used by Ministry of Jal Shakti.",
+        "The receipt for Namami Gange project is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Groundwater permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Jal Jeevan tap connection, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Namami Gange project, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Jal Jeevan tap connection",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Jal Shakti. Ask whether Jal Jeevan tap connection is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Jal Jeevan tap connection with the name and date already held for Namami Gange project."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Groundwater permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "statistics",
+      "name": "Ministry of Statistics and Programme Implementation",
+      "description": "Ministry of Statistics and Programme Implementation is the desk residents of Republic of India use for NSS survey schedule, MPLAD sanction, and CPI release query. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "NSS survey schedule",
+          "description": "NSS survey schedule is a live service of Ministry of Statistics and Programme Implementation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "MPLAD sanction",
+          "description": "MPLAD sanction is a live service of Ministry of Statistics and Programme Implementation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "CPI release query",
+          "description": "CPI release query is a live service of Ministry of Statistics and Programme Implementation. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A NSS survey schedule file was sent back because the name on the form does not match the civil register used by Ministry of Statistics and Programme Implementation.",
+        "The receipt for MPLAD sanction is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts CPI release query without travelling twice."
+      ],
+      "documentTips": [
+        "For NSS survey schedule, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For MPLAD sanction, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NSS survey schedule",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Statistics and Programme Implementation. Ask whether NSS survey schedule is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for NSS survey schedule with the name and date already held for MPLAD sanction."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about CPI release query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science",
+      "name": "Ministry of Science and Technology",
+      "description": "Ministry of Science and Technology is the desk residents of Republic of India use for INSPIRE fellowship, CSIR laboratory access, and Patent facilitation. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "INSPIRE fellowship",
+          "description": "INSPIRE fellowship is a live service of Ministry of Science and Technology. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "CSIR laboratory access",
+          "description": "CSIR laboratory access is a live service of Ministry of Science and Technology. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Patent facilitation",
+          "description": "Patent facilitation is a live service of Ministry of Science and Technology. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A INSPIRE fellowship file was sent back because the name on the form does not match the civil register used by Ministry of Science and Technology.",
+        "The receipt for CSIR laboratory access is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Patent facilitation without travelling twice."
+      ],
+      "documentTips": [
+        "For INSPIRE fellowship, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For CSIR laboratory access, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File INSPIRE fellowship",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Science and Technology. Ask whether INSPIRE fellowship is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for INSPIRE fellowship with the name and date already held for CSIR laboratory access."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Patent facilitation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "earth",
+      "name": "Ministry of Earth Sciences",
+      "description": "Ministry of Earth Sciences is the desk residents of Republic of India use for IMD weather warning, Tsunami bulletin, and Ocean data request. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "IMD weather warning",
+          "description": "IMD weather warning is a live service of Ministry of Earth Sciences. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tsunami bulletin",
+          "description": "Tsunami bulletin is a live service of Ministry of Earth Sciences. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ocean data request",
+          "description": "Ocean data request is a live service of Ministry of Earth Sciences. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A IMD weather warning file was sent back because the name on the form does not match the civil register used by Ministry of Earth Sciences.",
+        "The receipt for Tsunami bulletin is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ocean data request without travelling twice."
+      ],
+      "documentTips": [
+        "For IMD weather warning, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tsunami bulletin, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File IMD weather warning",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Earth Sciences. Ask whether IMD weather warning is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for IMD weather warning with the name and date already held for Tsunami bulletin."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ocean data request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "law",
+      "name": "Ministry of Law and Justice",
+      "description": "Ministry of Law and Justice is the desk residents of Republic of India use for Notary appointment, Electoral roll objection, and Legal aid at the district court. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Notary appointment",
+          "description": "Notary appointment is a live service of Ministry of Law and Justice. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Electoral roll objection",
+          "description": "Electoral roll objection is a live service of Ministry of Law and Justice. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legal aid at the district court",
+          "description": "Legal aid at the district court is a live service of Ministry of Law and Justice. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Notary appointment file was sent back because the name on the form does not match the civil register used by Ministry of Law and Justice.",
+        "The receipt for Electoral roll objection is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Legal aid at the district court without travelling twice."
+      ],
+      "documentTips": [
+        "For Notary appointment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Electoral roll objection, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Notary appointment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Law and Justice. Ask whether Notary appointment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Notary appointment with the name and date already held for Electoral roll objection."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Legal aid at the district court."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ayush",
+      "name": "Ministry of AYUSH",
+      "description": "Ministry of AYUSH is the desk residents of Republic of India use for AYUSH hospital registration, Namaste portal, and Medicinal plant licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Stethoscope",
+      "services": [
+        {
+          "name": "AYUSH hospital registration",
+          "description": "AYUSH hospital registration is a live service of Ministry of AYUSH. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Namaste portal",
+          "description": "Namaste portal is a live service of Ministry of AYUSH. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Medicinal plant licence",
+          "description": "Medicinal plant licence is a live service of Ministry of AYUSH. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A AYUSH hospital registration file was sent back because the name on the form does not match the civil register used by Ministry of AYUSH.",
+        "The receipt for Namaste portal is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Medicinal plant licence without travelling twice."
+      ],
+      "documentTips": [
+        "For AYUSH hospital registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Namaste portal, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File AYUSH hospital registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of AYUSH. Ask whether AYUSH hospital registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for AYUSH hospital registration with the name and date already held for Namaste portal."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Medicinal plant licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "skill",
+      "name": "Ministry of Skill Development and Entrepreneurship",
+      "description": "Ministry of Skill Development and Entrepreneurship is the desk residents of Republic of India use for PMKVY enrolment, Apprenticeship contract, and Skill India card. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "services": [
+        {
+          "name": "PMKVY enrolment",
+          "description": "PMKVY enrolment is a live service of Ministry of Skill Development and Entrepreneurship. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apprenticeship contract",
+          "description": "Apprenticeship contract is a live service of Ministry of Skill Development and Entrepreneurship. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Skill India card",
+          "description": "Skill India card is a live service of Ministry of Skill Development and Entrepreneurship. The counter in Republic of India records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A PMKVY enrolment file was sent back because the name on the form does not match the civil register used by Ministry of Skill Development and Entrepreneurship.",
+        "The receipt for Apprenticeship contract is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Skill India card without travelling twice."
+      ],
+      "documentTips": [
+        "For PMKVY enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apprenticeship contract, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PMKVY enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Skill Development and Entrepreneurship. Ask whether PMKVY enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for PMKVY enrolment with the name and date already held for Apprenticeship contract."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Skill India card."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
